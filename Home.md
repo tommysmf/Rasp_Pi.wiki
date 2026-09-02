@@ -1,0 +1,7 @@
+Welcome to the Rasp_Pi wiki!
+# Introduction
+In a world full of AI-integrated coding dominated by LLM's of various types and companies, the coding landscape has changed drastically.
+As a surfer (please let my flex work), I've learned never to try and fight back against tides. But rather go with the flow.
+This Rasp_pi is a first project of, hopefully, many. In which the wiki will function as a base of knowledge building. 
+For example, now I will dive into the world of Raspberri Pi's focusing on Pi Holes. This is a quite simple coding challenge for LLM's however, therefore I will first deepen my understanding of the Internet as a whole! (I understand that that will be impossible, but a basis ;)  )
+
